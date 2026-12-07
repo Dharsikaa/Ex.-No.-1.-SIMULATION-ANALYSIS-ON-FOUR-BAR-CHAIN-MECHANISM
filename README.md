@@ -29,7 +29,11 @@
 
 ## Output:
 
+<img width="1024" height="639" alt="Screenshot (143)" src="https://github.com/user-attachments/assets/0ebd5223-98d4-47a6-bc8f-bbe6af818a52" />
 
+<img width="1036" height="475" alt="Screenshot (144)" src="https://github.com/user-attachments/assets/9a5221f9-b8a7-4fad-a480-1de534b0203b" />
+
+<img width="1035" height="590" alt="Screenshot (145)" src="https://github.com/user-attachments/assets/ca07b23a-42d0-43a2-8a6c-0c23267f3f5f" />
 
 ### Name:Dharsika.R
 ### Register Number: 26017563
